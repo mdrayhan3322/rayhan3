@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "317113151940",
+    "project_id": "rayhan-4e3df",
+    "storage_bucket": "rayhan-4e3df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:317113151940:android:fffdeaefce2a0b2d4af491",
+        "android_client_info": {
+          "package_name": "com.example.rayhan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbzfGoYgKKFtc9pMqqEID5m1yQT0qcaY4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
